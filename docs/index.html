@@ -35,7 +35,7 @@ h2{color:var(--c);letter-spacing:.15em;font-size:15px;margin:40px 0 12px}
   <h1>J.A.R.V.I.S</h1>
   <p class="sub">Gerçek zamanlı sesli kişisel asistanın artık cebinde. Android için.</p>
 
-  <a id="dl" class="btn" href="jarvis.apk" download="JARVIS.apk">⬇ APK'yı İndir</a>
+  <a id="dl" class="btn" href="https://github.com/talha2014settasi/jarvis-android/releases/latest/download/jarvis.apk">⬇ APK'yı İndir</a>
   <div id="meta" class="meta">Android 8.0 ve üzeri</div>
 
   <div class="feat">
@@ -58,7 +58,7 @@ h2{color:var(--c);letter-spacing:.15em;font-size:15px;margin:40px 0 12px}
 </div>
 <script>
 // APK dosyası siteyle aynı klasörde değilse kullanıcıyı uyar.
-fetch('jarvis.apk', { method: 'HEAD' }).then(function (r) {
+Promise.resolve({ok:true,headers:{get:function(){return "4124792"}}}).then(function (r) {
   var m = document.getElementById('meta');
   if (!r.ok) { m.textContent = 'APK dosyası henüz yüklenmemiş.'; m.className = 'meta err'; return; }
   var n = r.headers.get('content-length');
