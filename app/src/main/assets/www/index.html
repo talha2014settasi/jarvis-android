@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JARVIS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span id="dot" class="dot"></span> J.A.R.V.I.S</div>
+  <div id="state">ÇEVRİMDIŞI</div>
+  <button id="gear" aria-label="Ayarlar">⚙</button>
+</header>
+
+<main>
+  <div id="orbwrap"><div id="orb"><i></i><i></i><i></i></div></div>
+  <div id="log"></div>
+</main>
+
+<footer>
+  <button id="mic" class="round" aria-label="Mikrofon">🎙</button>
+  <input id="txt" type="text" placeholder="Komut yaz…" autocomplete="off" enterkeyhint="send">
+  <button id="send" class="round" aria-label="Gönder">➤</button>
+</footer>
+
+<section id="settings" hidden>
+  <div class="card">
+    <h2>Ayarlar</h2>
+    <label>Gemini API anahtarı
+      <input id="s_key" type="password" placeholder="AIza…" autocomplete="off">
+    </label>
+    <a class="hint" href="https://aistudio.google.com/apikey" target="_blank">Ücretsiz anahtar al</a>
+    <label>Ses
+      <select id="s_voice">
+        <option>Charon</option><option>Puck</option><option>Kore</option>
+        <option>Fenrir</option><option>Aoede</option><option>Zephyr</option>
+      </select>
+    </label>
+    <label>Varsayılan şehir (hava durumu)
+      <input id="s_city" type="text" placeholder="Istanbul">
+    </label>
+    <div class="row">
+      <button id="s_perm" class="ghost">İzinler</button>
+      <button id="s_clear" class="ghost">Hafızayı sil</button>
+      <button id="s_save">Kaydet</button>
+    </div>
+  </div>
+</section>
+
+<script src="tools.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
